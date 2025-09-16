@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expo Juegos Sarith</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #84fab0, #8fd3f4);
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #222;
+    }
+    .games-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .game-card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+    .game-card:hover {
+      transform: translateY(-8px);
+    }
+    .game-image {
+      font-size: 60px;
+      text-align: center;
+      padding: 20px;
+    }
+    .game-info {
+      padding: 15px;
+      text-align: center;
+    }
+    .game-title {
+      font-size: 1.3em;
+      margin-bottom: 10px;
+      color: #444;
+    }
+    .game-description {
+      font-size: 0.9em;
+      margin-bottom: 15px;
+      color: #666;
+    }
+    .play-button {
+      background: linear-gradient(45deg, #667eea, #764ba2);
+      border: none;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 25px;
+      font-size: 0.95em;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .play-button:hover {
+      background: linear-gradient(45deg, #764ba2, #667eea);
+    }
+  </style>
+</head>
+<body>
+  <h1>🎮 Expo Juegos Sarith 🎮</h1>
+  <div class="games-container">
+
+    <!-- Tower Blocks -->
+    <div class="game-card" onclick="window.open('Tower-blocks/index.html', '_blank')">
+      <div class="game-image">🔲</div>
+      <div class="game-info">
+        <h3 class="game-title">Tower Blocks</h3>
+        <p class="game-description">Construye la torre más alta apilando bloques con precisión.</p>
+        <button class="play-button">¡Jugar Ahora!</button>
+      </div>
+    </div>
+
+    <!-- Snake -->
+    <div class="game-card" onclick="window.open('snake_game/index.html', '_blank')">
+      <div class="game-image">🐍</div>
+      <div class="game-info">
+        <h3 class="game-title">Snake Game</h3>
+        <p class="game-description">Come manzanas y crece sin chocar contigo mismo. Nostalgia pura.</p>
+        <button class="play-button">¡Jugar Ahora!</button>
+      </div>
+    </div>
+
+    <!-- Pong -->
+    <div class="game-card" onclick="window.open('Pong-Game/index.html', '_blank')">
+      <div class="game-image">🏓</div>
+      <div class="game-info">
+        <h3 class="game-title">Pong Game</h3>
+        <p class="game-description">El clásico primer videojuego de la historia. Mueve tu paleta y gana.</p>
+        <button class="play-button">¡Jugar Ahora!</button>
+      </div>
+    </div>
+
+    <!-- Tiro al Blanco -->
+    <div class="game-card" onclick="window.open('tiro_blanco/index.html', '_blank')">
+      <div class="game-image">🎯</div>
+      <div class="game-info">
+        <h3 class="game-title">Tiro al Blanco</h3>
+        <p class="game-description">Apunta y dispara para demostrar tu puntería.</p>
+        <button class="play-button">¡Jugar Ahora!</button>
+      </div>
+    </div>
+
+    <!-- Pacman -->
+    <div class="game-card" onclick="window.open('pacmann/index.html', '_blank')">
+      <div class="game-image">👻</div>
+      <div class="game-info">
+        <h3 class="game-title">Pac-Mann</h3>
+        <p class="game-description">Come bolitas y esquiva fantasmas en este laberinto clásico.</p>
+        <button class="play-button">¡Jugar Ahora!</button>
+      </div>
+    </div>
+
+    <!-- Flappy Bird -->
+    <div class="game-card" onclick="window.open('flappy-bird/index.html', '_blank')">
+      <div class="game-image">🐦</div>
+      <div class="game-info">
+        <h3 class="game-title">Flappy Bird</h3>
+        <p class="game-description">Vuela entre tuberías. Simple pero adictivo.</p>
+        <button class="play-button">¡Jugar Ahora!</button>
+      </div>
+    </div>
+
+    <!-- Carrera del Caos -->
+    <div class="game-card" onclick="window.open('carrera_del_caos/index.html', '_blank')">
+      <div class="game-image">🏎️</div>
+      <div class="game-info">
+        <h3 class="game-title">Carrera del Caos</h3>
+        <p class="game-description">Esquiva obstáculos y llega primero en esta loca carrera.</p>
+        <button class="play-button">¡Jugar Ahora!</button>
+      </div>
+    </div>
+
+    <!-- Juego 2D -->
+    <div class="game-card" onclick="window.open('Juego_2D/index.html', '_blank')">
+      <div class="game-image">🌟</div>
+      <div class="game-info">
+        <h3 class="game-title">Juego 2D</h3>
+        <p class="game-description">Explora un mundo 2D lleno de diversión y retos.</p>
+        <button class="play-button">¡Jugar Ahora!</button>
+      </div>
+    </div>
+
+    <!-- Juego (minúscula) -->
+    <div class="game-card" onclick="window.open('juego/index.html', '_blank')">
+      <div class="game-image">💖✨</div>
+      <div class="game-info">
+        <h3 class="game-title">Juego clásico</h3>
+        <p class="game-description">Un proyecto clásico con mucha diversión.</p>
+        <button class="play-button">¡Jugar Ahora!</button>
+      </div>
+    </div>
+
+    <!-- Juego (mayúscula) -->
+    <div class="game-card" onclick="window.open('Juego_2D/index.html', '_blank')">
+      <div class="game-image">🛸</div>
+      <div class="game-info">
+        <h3 class="game-title">Nave Espacial</h3>
+        <p class="game-description">Juega tumbando nave espaciales.</p>
+        <button class="play-button">¡Jugar Ahora!</button>
+      </div>
+    </div>
+
+    <!-- Juegos PHP -->
+    <div class="game-card" onclick="window.open('juegos_php/index.html', '_blank')">
+      <div class="game-image">🌸🌟</div>
+      <div class="game-info">
+        <h3 class="game-title">Juego PHP</h3>
+        <p class="game-description">Experimenta con este juego hecho para las girls.</p>
+        <button class="play-button">¡Jugar Ahora!</button>
+      </div>
+    </div>
+
+    <!-- Sarith -->
+    <div class="game-card" onclick="window.open('sarith/index.html', '_blank')">
+      <div class="game-image">🚀</div>
+      <div class="game-info">
+        <h3 class="game-title">Nave Escritora</h3>
+        <p class="game-description">Un juego especial con características únicas.</p>
+        <button class="play-button">¡Jugar Ahora!</button>
+      </div>
+    </div>
+    <!-- Dinosaurio -->
+    <div class="game-card" onclick="window.open('dinosaurio_de_google-/index.html', '_blank')">
+        <div class="game-image">🦕</div>
+        <div class="game-info">
+          <h3 class="game-title">Dinosaurio</h3>
+          <p class="game-description">Experimenta con este juego, juagndo al dinosaurio de google.</p>
+          <button class="play-button">¡Jugar Ahora!</button>
+        </div>
+      </div>
+
+    <!-- Ninja -->
+    <div class="game-card" onclick="window.open('juegp2.0/index.html', '_blank')">
+        <div class="game-image">🥷</div>
+        <div class="game-info">
+          <h3 class="game-title">Ninja</h3>
+          <p class="game-description">Experimenta con este juego tratando ser un ninja.</p>
+          <button class="play-button">¡Jugar Ahora!</button>
+        </div>
+      </div>
+    <!-- Candy Crush -->
+    <div class="game-card" onclick="window.open('Candy_Crush/index.html', '_blank')">
+        <div class="game-image">🍬🍭🔨💥</div>
+        <div class="game-info">
+          <h3 class="game-title">Candy Crush</h3>
+          <p class="game-description">Experimenta con este juego jugando candy crush.</p>
+          <button class="play-button">¡Jugar Ahora!</button>
+        </div>
+      </div>
+    
+      <!-- Supervivencia -->
+      <div class="game-card" onclick="window.open('juego_2d/index.html', '_blank')">
+        <div class="game-image">🎗️</div>
+        <div class="game-info">
+          <h3 class="game-title">Sobreviviendo</h3>
+          <p class="game-description">Experimenta con este juego sobreviviendo.</p>
+          <button class="play-button">¡Jugar Ahora!</button>
+        </div>
+      </div>    
+
+
+  </div>
+</body>
+</html>
